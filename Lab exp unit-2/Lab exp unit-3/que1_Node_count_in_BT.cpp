@@ -22,7 +22,7 @@ int countNodes(Node* root) {
 }
 
 int main() {
-    Node* root = createNode(10);
+    Node* root = createNode(80);
     root->left = createNode(20);
     root->right = createNode(30);
     root->left->left = createNode(40);
