@@ -43,7 +43,7 @@ int main() {
     
     TreeNode* root = new TreeNode(4);
     root->left = new TreeNode(1);
-    root->right = new TreeNode(5);
+    root->right = new TreeNode(7);
 
     Solution obj;
     root = obj.bstToGst(root);
