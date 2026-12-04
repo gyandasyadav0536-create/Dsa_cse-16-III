@@ -87,7 +87,7 @@ int main() {
     root = insert(root, 6);
     root = insert(root, 2);
     root = insert(root, 4);
-    root = insert(root, 7);
+    root = insert(root, 8);
 
     cout << "Before deletion: ";
     inorder(root);
