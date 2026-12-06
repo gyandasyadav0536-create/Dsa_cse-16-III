@@ -61,7 +61,7 @@ int main() {
     root->left->right = new TreeNode(2);
     root->left->right->right = new TreeNode(3);
 
-    root->right->left = new TreeNode(5);
+    root->right->left = new TreeNode(7);
     root->right->right = new TreeNode(9);
     root->right->right->right = new TreeNode(8);
 
