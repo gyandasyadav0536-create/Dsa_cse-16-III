@@ -34,7 +34,7 @@ public:
 int main() {
     TreeNode* root = new TreeNode(1);
     root->right = new TreeNode(2);
-    root->right->left = new TreeNode(4);
+    root->right->left = new TreeNode(5);
 
     Solution obj;
     vector<int> result = obj.inorderTraversal(root);
