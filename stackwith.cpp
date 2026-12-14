@@ -54,7 +54,7 @@ st.display();
 cout<<endl;
 
 st.pop();
-st.push(60);
+st.push(80);
 cout<<"after deletion"<<endl;
 st.display();
 
