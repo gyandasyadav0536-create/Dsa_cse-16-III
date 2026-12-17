@@ -46,7 +46,7 @@ int N;
 cin>>N;
  stack st( N);
  st.push(10);
-st.push(20);
+st.push(25);
 st.push(10);
 st.push(40);
 cout<<"after insertion"<<endl;
